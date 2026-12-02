@@ -22,7 +22,7 @@ on:
         type: number
 
   schedule:
-    - cron: "30 0/6 * * *"
+    - cron: "30 6,12,18 * * *"
   # master 分支发生普通推送时执行。
   push:
     branches:
